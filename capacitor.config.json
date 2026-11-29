@@ -1,0 +1,17 @@
+{
+  "appId": "tr.com.weyonetim.app",
+  "appName": "WE Yönetim",
+  "webDir": "www",
+  "server": {
+    "url": "https://www.weyonetim.com.tr/account",
+    "allowNavigation": ["weyonetim.com.tr", "*.weyonetim.com.tr"],
+    "errorPath": "index.html"
+  },
+  "android": {
+    "backgroundColor": "#14245A"
+  },
+  "ios": {
+    "backgroundColor": "#14245A",
+    "contentInset": "always"
+  }
+}
