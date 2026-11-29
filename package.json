@@ -1,0 +1,19 @@
+{
+  "name": "weyonetim-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WE Yönetim mobil uygulaması (Capacitor kabuğu)",
+  "scripts": {
+    "icon": "node scripts/icon.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/ios": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "4.0.0",
+    "@capacitor/cli": "8.6.3",
+    "sharp": "0.35.6"
+  }
+}
